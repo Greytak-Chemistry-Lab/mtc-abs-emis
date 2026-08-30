@@ -10,7 +10,7 @@
 
 % Example data collected by Nuwa with oleate-capped QDs and Rhodamine 640
 % reference
-inputdir=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis-test/og', ...
+inputdir=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis','og', ...
     'example_data','NJ1-63_QY_oleate_qds');
 
 %% load absorption data with uvvis function

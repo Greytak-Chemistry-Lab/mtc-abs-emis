@@ -3,14 +3,14 @@
 % now using the updated uvvis function to load data into qysetup structures
 % See also: uvvis qysetup qyplot 
 
-% This script uses functions in matlab-abg-core and matlab-abs-emis
+% This script uses functions in mtc-abg-core and mtc-abs-emis
 % toolboxes. If they aren't in your startup.m uncomment below:
-% setup_abg('matlab-abg-core');
-% setup_abg('matlab-abs-emis');
+% setup_abg('mtc-abg-core');
+% setup_abg('mtc-abs-emis');
 
 % Example data collected by Nuwa with oleate-capped QDs and Rhodamine 640
 % reference
-inputdir=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis-test','og', ...
+inputdir=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis','og', ...
     'example_data','NJ1-63_QY_oleate_qds');
 
 %% load absorption data with uvvis function

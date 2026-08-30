@@ -9,14 +9,14 @@
 % collection. An additional reagent addition is performed at 38 minutes.
 % Data from Bishal Adhikari.
 %
-% Makes use of custom functions in matlab-abg-core and matlab-abs-emis
+% Makes use of custom functions in mtc-abg-core and mtc-abs-emis
 
 
 clear; clc; close all;
 
 %% load the data
 % construct file path in a platform-independent manner
-inputdir=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis-test/og', ...
+inputdir=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis','og', ...
     'example_data','pembroke_avenir_aris_spectrometer');
 inputfile='absorbance_2025_12_25_PQD_wOLAMBr.spz';
 % load data

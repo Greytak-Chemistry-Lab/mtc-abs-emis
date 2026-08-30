@@ -1,5 +1,5 @@
 %% Using emis_load.m to load data from a file with many spectra
-inputfolder=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis-test/og', ...
+inputfolder=fullfile(getpref('greytaklab','customtoolboxpath'),'mtc-abs-emis','og', ...
     'example_data','pembroke_avenir_aris_spectrometer');
 inputfile='room_light_intensity_2025-12-19-15.52.22-auto-saved.spz';
 % this file contains a series of spectra of fluorescent room light emission
