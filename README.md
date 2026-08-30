@@ -126,7 +126,7 @@ For old work requiring legacy functions, you can additionally run `setup-abg('mt
 in the `templates` folder. The data that they require is stored in 
 `example_data`, usually in a subfolder for each dataset.
 -	Documentation for templates is maintained within the help blocks for 
-each one: type `help templatename` for info on one, `help matlab-abs-emis/templates` 
+each one: type `help templatename` for info on one, `help mtc-abs-emis/templates` 
 for an overview, or generate a “Help report” on the templates folder
 -	Current examples:
     - **`demo1_load_abs_emission_data_qyplot.m`**: load absorption and emission 
