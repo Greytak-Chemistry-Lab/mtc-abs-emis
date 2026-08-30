@@ -19,7 +19,7 @@ For more information about our laboratory see the Greytak Chemisty Lab's
  [GitHub Pages site](https://greytak-chemistry-lab.github.io), or our group website.
 
 
-Andrew Greytak’s research lab, University of South Carolina. 
+Andrew Greytakâ€™s research lab, University of South Carolina. 
 
 
 ## Overview:
@@ -66,15 +66,15 @@ automatically using data in `abs` when `qyupdate` is called.
 while you can easily convert nm to ev with `ev` function from core 
 repo, changing an emission spectrum to a function of energy requires 
 multiplication by a wavelength-dependent factor)
-- **`raw`**: vector of emission spectrum intensity values. The “raw” name is 
+- **`raw`**: vector of emission spectrum intensity values. The â€œrawâ€ name is 
 because some spectrometers return raw detector signals that must be 
 corrected with a calibration file to give values that are truly 
 proportional to intensity. Though we usually receive corrected data 
 from instruments now, raw should contain the data loaded from the file 
 specified by emisfile. Most functions will assume `cor` contains the 
 data we actually want to use.
-- **`cor`**: vector of “corrected” emission spectrum intensity values. 
-It will be populated from `raw` by `qyupdate` if it doesn’t exist. In some 
+- **`cor`**: vector of â€œcorrectedâ€ emission spectrum intensity values. 
+It will be populated from `raw` by `qyupdate` if it doesnâ€™t exist. In some 
 cases we use `cor` to hold emission spectra that have been normalized, 
 scaled according to concentration or absorbance, etc. Most functions 
 will assume `cor` contains the data we actually want to use.
@@ -88,7 +88,7 @@ of an emission spectrum. It is not automatically populated.
 - **`extra`**: a field that is (meant to be) a structure. The structure can 
 have any fields you like and is a way to store additional data without 
 messing up the `qysetup` field names (so that you can still add it to 
-a vector of other qysetup struct’s). Some common fields are:
+a vector of other qysetup structâ€™s). Some common fields are:
     - **`timevec`**: a matlab `datevec` sting with a timestamp
     - **`time`** elapsed time since the start of an experiment in seconds
     - **`int_time_usec`**: integration time for emission data in microseconds
@@ -98,7 +98,7 @@ however, usage will vary.
 
 -   Documentation for functions is maintained within the help blocks for 
 each one: type `help functionname` for info on one, `help mtc-abs-emis/functions` 
-for an overview, or generate a “Help report” on the `functions` folder
+for an overview, or generate a â€œHelp reportâ€ on the `functions` folder
 -	Most functions take qysetup types as inputs or outputs, but there are 
 a few additional tools
 -	A function for QD size calibration is currently in development as 
@@ -109,7 +109,7 @@ a few additional tools
 See the `README.md` file in the `mtc-abg-core` repo for a general description of our approach to "variations" and "versions". It works slightly differently in this toolbox at present. 
 
 - **`og`** original variation, intended to be sufficient for new work. Subfolders:
-    - **`example_data**
+    - **`example_data`**
 	- **`functions`**
 	- **`templates`**
 - **`legacy`** contains functions that have been deprecated (should no longer be used in new work) but may be needed for compatibility if you are running old scripts developed by our lab. Subfolder:
@@ -127,9 +127,9 @@ in the `templates` folder. The data that they require is stored in
 `example_data`, usually in a subfolder for each dataset.
 -	Documentation for templates is maintained within the help blocks for 
 each one: type `help templatename` for info on one, `help matlab-abs-emis/templates` 
-for an overview, or generate a “Help report” on the templates folder
+for an overview, or generate a â€œHelp reportâ€ on the templates folder
 -	Current examples:
-    - **`load_abs_emission_data_qyplot.m`**: load absorption and emission 
+    - **`demo1_load_abs_emission_data_qyplot.m`**: load absorption and emission 
 spectra for a quantum dot sample and a rhodamine dye standard, 
 and make an overlaid plot with labeled, dual axes and a legend 
 that indicates the absorbance values at the specified 
@@ -141,11 +141,12 @@ demonstrates the various options available in uvplot_fancy.
         - TODO: add a table of reference dye parameters and an Excel 
 		table template to perform the QY calculation to this 
 		repository!
-	- **`emission_data_load_from_pembroke_demo.m`**: Load a series of 
-emission spectra
-    - **`absorbance_vs_time_and_wavelength_map_demo.m`**: Load absorbance 
-data and make a contour plot
-    - **`uvplot_fancy_demo.m`**: Demonstrates how to use the `uvplot_fancy` function, including the ability to plot vs energy, add a top axis, and create vertically displaced plots.
+    - **`demo2_with_uvplot_fancy.m`**: Demonstrates how to use the `uvplot_fancy`
+function, including the ability to plot vs energy, add a top axis, and create vertically displaced plots.
+	- **`demo3_emission_data_test_from_pembroke.m`**: Load a series of 
+emission spectra.
+    - **`demo4_absorbance_vs_time_and_wavelength_map.m`**: Load absorbance 
+data and make a contour plot of absorbance vs wavelength and time.
 -	We could use more examples! Especially ones that demonstrate 
 `uvscale`, `uvnorm`, `uvscatter`, `uvsum`, `uvdiff`, and `uv_dconv_w_fminsearch`.
 
@@ -161,7 +162,10 @@ explicitly in comments.
 
 ## Attribution and license
 
-> The "Matlab Toolbox for Chemists" is a project of the Greytak Chemistry Lab – `github.com/greytak-chemistry-lab/mtc-abg-core`
+> The "Matlab Toolbox for Chemists" is a project of the Greytak Chemistry Lab:
+>
+> `github.com/greytak-chemistry-lab/mtc-abg-core`
+>
 > This module: `github.com/greytak-chemistry-lab/mtc-abs-emis`
 >
 > Copyright Andrew B Greytak with applicable rights reserved by the University of South Carolina. Email: `greytak@sc.edu`.
