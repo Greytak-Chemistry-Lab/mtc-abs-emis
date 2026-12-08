@@ -1,7 +1,7 @@
 function out=uvvis(varargin)
 % load UV-vis absorbance data into new or existing qysetup structure
 %
-% OUT=uvload(FILENAME,[INPUT],['instr']) 
+% OUT=uvvis(FILENAME,[INPUT],['instr']) 
 % 
 % Updates struct vector INPUT with absorption data from one of several
 % instruments.
@@ -159,6 +159,7 @@ switch my_instrument
         if(exist(filename,'file'))
             A=importdata(filename);
             data=A.data;
+            data=data(find(~isnan(data(:,2))),:); % cut extraneous metadata below
             textdata=A.textdata;
             %     colheaders=A.colheaders;
             colheaders=strsplit(A.textdata{1,1},',');
@@ -166,10 +167,11 @@ switch my_instrument
         
             %     abs_wl=data(:,1);
             [pathstring basename ext]=fileparts(filename);
+            
 
             for(j=1:length(colheaders))
             %     out(i).absfile=basename; ... to save only filename
-               out(j).absfile=colheaders{j+1}; ... to save only column header
+               out(j).absfile=colheaders{j}; ... to save only column header
             %   out(j).absfile=[basename ':' colheaders{j}]; ... to save both
                out(j).abs_wl=data(:,(2*(j-1))+1); 
                out(j).abs=data(:,(2*(j-1))+2);
